@@ -1,0 +1,31 @@
+# .NET
+bin/
+obj/
+
+# Angular
+node_modules/
+dist/
+.angular/
+
+# VS / VS Code
+.vs/
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# User files
+*.user
+
+# Logs
+*.log
